@@ -1,0 +1,7 @@
+yt-notes/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.claude/settings.local.json
+*.log
